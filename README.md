@@ -8,13 +8,13 @@
 
 | 软件 | 已核对的正式版 | 已核对的测试版 | 本地化文件 |
 |---|---|---|---|
-| MSI Afterburner | 4.6.6（16757） | 4.6.7 Beta 2（16935）、Beta 4（17439） | `Localization/CHN`、`Skins/MSIWin11Dark-zh-CN.usf` |
-| RTSS | 7.3.7（28314） | 7.3.8 Beta 1（28315） | `RTSS/Localization/CHN`、`RTSS/Skins/Default4Chinese.usf` |
+| MSI Afterburner | 4.6.6（16757） | 4.6.7 Beta 2（16935）、Beta 3（17352）、Beta 4（17439）、Beta 5（19412） | `Localization/CHN`、`Skins/MSIWin11Dark-zh-CN.usf` |
+| RTSS | 7.3.7（28314） | 7.3.8 Beta 1（28315、28316） | `RTSS/Localization/CHN`、`RTSS/Skins/Default4Chinese.usf` |
 
 本地化包标识为 `CHN`，代码页为 936（GBK）。版本核对以安装包里的语言资源、可本地化界面和皮肤文件为准。
 
-- MSI Afterburner [MSI 下载页](https://www.msi.com/Landing/afterburner) · [开发者发布的 Beta 4](https://forums.guru3d.com/threads/msi-afterburner-v4-6-7-beta-1-is-approaching.458132/post-6453140)
-- RTSS [Guru3D 正式版](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/) · [开发者发布的 7.3.8 Beta 1](https://forums.guru3d.com/threads/msi-afterburner-v4-6-7-beta-1-is-approaching.458132/post-6452793)
+- MSI Afterburner [MSI 下载页](https://www.msi.com/Landing/afterburner) · [Beta 4（17439）](https://forums.guru3d.com/threads/msi-afterburner-v4-6-7-beta-1-is-approaching.458132/post-6453140) · [Beta 5（19412）](https://ftp.nluug.nl/pub/games/PC/guru3d/afterburner/beta/%5BGuru3D%5D-MSIAfterburnerSetup467Beta5Build19412.rar)
+- RTSS [Guru3D 正式版](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/) · [Beta 1（28315）](https://forums.guru3d.com/threads/msi-afterburner-v4-6-7-beta-1-is-approaching.458132/post-6452793) · [Beta 1（28316）](https://ftp.nluug.nl/pub/games/PC/guru3d/afterburner/beta/%5BGuru3D%5D-RTSSSetup738Beta1Build28316.rar)
 
 ## 项目结构
 
@@ -109,6 +109,8 @@ Localization\CHN\
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\Installer\Build.ps1
 ```
+
+发布构建可用 `-Version 1.0.6` 指定与发布标签一致的版本号。该值也用于 Windows 文件属性。
 
 ### 安装
 

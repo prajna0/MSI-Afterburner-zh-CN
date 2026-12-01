@@ -128,7 +128,7 @@
 #dst 启用64-位应用程序支持服务
 #end
 #src Enable benchmark mode
-#dst 启用基准模式
+#dst 启用基准测试模式
 #end
 #src Enable framerate limiter
 #dst 启用帧率限制器

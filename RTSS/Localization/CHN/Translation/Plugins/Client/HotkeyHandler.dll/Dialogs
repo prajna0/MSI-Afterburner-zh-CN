@@ -221,7 +221,7 @@
 #dst 启用自动预录模式
 #end
 #src Benchmark
-#dst 基准
+#dst 基准测试
 #end
 #src Begin recording
 #dst 开始录制

@@ -110,7 +110,7 @@
 #dst 需要重新启动才能完成 %PRODUCTNAME% 的安装!
 #end
 #src Some system components cannot be hooked right now. It is strongly recommended to restart application.
-#dst 某些系统组件现在无法挂钩钩取。强烈建议重新启动应用程序。
+#dst 暂时无法挂钩部分系统组件。强烈建议重启应用程序。
 #end
 #src Skin scaling %d%%
 #dst 皮肤缩放 %d%%
@@ -143,7 +143,7 @@
 #dst 未安装所需的DirectX运行库！（尝试更新DX解决O(∩_∩)O）屏幕显示(OSD)可能无法正常工作！
 #end
 #src %s components cannot be hooked right now. It is strongly recommended to restart application.
-#dst 目前不可能实现%s组件。强烈建议重新启动应用程序。
+#dst 暂时无法挂钩 %s 组件。强烈建议重启应用程序。
 #end
 #src %s is not found, installation is corrupted!
 #dst 找不到 %s，安装已损坏！

@@ -740,3 +740,19 @@
 #src Minimum limit
 #dst 下限
 #end
+
+#src External application settings
+#dst 外部程序设置
+#end
+
+#src Launch priority
+#dst 启动顺序
+#end
+
+#src before profile
+#dst 应用配置文件前
+#end
+
+#src after profile
+#dst 应用配置文件后
+#end

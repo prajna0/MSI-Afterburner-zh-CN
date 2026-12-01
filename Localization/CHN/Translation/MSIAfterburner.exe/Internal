@@ -489,3 +489,31 @@
 #src Reference temperature : %d °C
 #dst 参考温度：%d °C
 #end
+
+#src Point %d
+#dst 节点 %d
+#end
+
+#src Crossbar clock
+#dst 交叉开关频率
+#end
+
+#src GPU%d crossbar clock
+#dst GPU%d 交叉开关频率
+#end
+
+#src System clock
+#dst 系统频率
+#end
+
+#src GPU%d system clock
+#dst GPU%d 系统频率
+#end
+
+#src Display driver rail %s
+#dst 显示驱动电压轨 %s
+#end
+
+#src out of warranty
+#dst 超出保修范围
+#end
