@@ -137,7 +137,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Installer\Build.ps1
 2. 把仓库中 `RTSS\Localization\CHN` 复制到安装目录的 `Localization`，把 `RTSS\Skins\Default4Chinese.usf` 复制到安装目录的 `Skins`。如果以前装过 RTSS 中文包，先将旧的 `Localization\CH` 或 `Localization\CHN` 备份到安装目录之外。
 3. 启动 RTSS，打开 `Setup`（设置）→「用户界面」，选择 `Simplified Chinese`（简体中文），再选择「RivaTunerStatisticsServer 中文版默认皮肤」。应用后重启 RTSS。
 
-RTSS 语言包覆盖属性、工具提示、叠加层编辑器、快捷键和编码器插件。新版皮肤加入 OSD 的上中、下中、左中、右中四个定位按钮，并将开关状态改为「开／关」。Metro 皮肤由 00pontiac 制作，中文皮肤由 OoOmn 制作。
+RTSS 语言包覆盖属性、工具提示、叠加层编辑器、快捷键和编码器插件，其中保留了旧版 zzz 汉化的部分译文。新版皮肤加入 OSD 的上中、下中、左中、右中四个定位按钮，并将开关状态改为「开／关」。Metro 皮肤由 00pontiac 制作，中文皮肤由 OoOmn 制作。
 
 ## 验证方法
 
