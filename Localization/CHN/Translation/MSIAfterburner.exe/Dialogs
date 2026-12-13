@@ -66,13 +66,13 @@
 #dst 每次启动时
 #end
 #src on startup daily
-#dst 启动时（每天一次）
+#dst 启动时 (每天一次)
 #end
 #src on startup weekly
-#dst 启动时（每周一次）
+#dst 启动时 (每周一次)
 #end
 #src on startup monthly
-#dst 启动时（每月一次）
+#dst 启动时 (每月一次)
 #end
 #src Check now
 #dst 立即检查
@@ -85,16 +85,16 @@
 #dst 自动风扇控制属性
 #end
 #src Enable user defined software automatic fan control
-#dst 启用自定义风扇曲线（软件控制）
+#dst 启用自定义风扇曲线 (软件控制)
 #end
 #src Temperature, 癈
-#dst 温度（°C）
+#dst 温度 (°C)
 #end
 #src Temperature, °C
-#dst 温度（°C）
+#dst 温度 (°C)
 #end
 #src Fan speed, %
-#dst 风扇转速（%）
+#dst 风扇转速 (%)
 #end
 #src Predefined fan speed curve
 #dst 预定义风扇转速曲线
@@ -106,13 +106,13 @@
 #dst 默认
 #end
 #src Fan speed update period (in milliseconds)
-#dst 风扇转速更新周期（毫秒）
+#dst 风扇转速更新周期 (毫秒)
 #end
 #src Temperature hysteresis (in °C)
-#dst 温度迟滞（°C）
+#dst 温度迟滞 (°C)
 #end
 #src Temperature hysteresis (in 癈)
-#dst 温度迟滞（°C）
+#dst 温度迟滞 (°C)
 #end
 #src Force fan speed update on each period
 #dst 每个周期强制更新风扇转速
@@ -125,7 +125,7 @@
 #dst 硬件监控属性
 #end
 #src Hardware polling period (in milliseconds)
-#dst 硬件轮询周期（毫秒）
+#dst 硬件轮询周期 (毫秒)
 #end
 #src Hardware monitoring history logging properties
 #dst 硬件监控日志设置
@@ -134,7 +134,7 @@
 #dst 浏览
 #end
 #src Stop logging when log size exceeds this value (in MB)
-#dst 日志超过此大小时停止记录（MB）
+#dst 日志超过此大小时停止记录 (MB)
 #end
 #src Recreate existing log files
 #dst 覆盖已有日志文件
@@ -662,7 +662,7 @@
 #dst 添加对齐方式
 #end
 #src Width (in characters)
-#dst 宽度（字符数）
+#dst 宽度 (字符数)
 #end
 #src Type
 #dst 类型
@@ -677,7 +677,7 @@
 #dst 添加字号
 #end
 #src Size (in percents)
-#dst 字号（百分比）
+#dst 字号 (百分比)
 #end
 #src Style
 #dst 样式
@@ -695,7 +695,7 @@
 #dst 报警设置
 #end
 #src Timeout (in milliseconds)
-#dst 报警延迟（毫秒）
+#dst 报警延迟 (毫秒)
 #end
 #src Play sound on alarm
 #dst 报警时播放声音
