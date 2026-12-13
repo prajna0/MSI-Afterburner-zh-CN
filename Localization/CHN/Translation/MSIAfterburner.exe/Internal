@@ -230,13 +230,13 @@
 #dst GPU%d SLI 同步限制
 #end
 #src Frequency, MHz
-#dst 频率, MHz
+#dst 频率（MHz）
 #end
 #src Voltage, mV
-#dst 电压, mV
+#dst 电压（mV）
 #end
 #src Power, %
-#dst 功耗, %
+#dst 功耗（%）
 #end
 #src OC Scanner
 #dst OC Scanner
@@ -452,7 +452,7 @@
 #end
 
 #src Failed to import voltage/frequency curve!
-#dst 导入电压/频率曲线失败!
+#dst 无法导入电压/频率曲线。
 #end
 
 #src Dumping thermal changes, last dump : %s
@@ -475,7 +475,7 @@
 #end
 
 #src Reference temperature : %d 癈
-#dst 参考温度:%d °C
+#dst 参考温度：%d °C
 #end
 
 #src Voltage from

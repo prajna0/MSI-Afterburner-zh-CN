@@ -54,7 +54,7 @@
 #dst 更新检查
 #end
 #src Check for available product updates
-#dst 检查可用的产品更新
+#dst 检查软件更新
 #end
 #src Check for available product beta versions
 #dst 同时检查测试版
@@ -85,16 +85,16 @@
 #dst 自动风扇控制属性
 #end
 #src Enable user defined software automatic fan control
-#dst 启用用户自定义软件自动风扇控制
+#dst 启用自定义风扇曲线（软件控制）
 #end
 #src Temperature, 癈
-#dst 温度,°C
+#dst 温度（°C）
 #end
 #src Temperature, °C
-#dst 温度,°C
+#dst 温度（°C）
 #end
 #src Fan speed, %
-#dst 风扇转速,%
+#dst 风扇转速（%）
 #end
 #src Predefined fan speed curve
 #dst 预定义风扇转速曲线
@@ -106,16 +106,16 @@
 #dst 默认
 #end
 #src Fan speed update period (in milliseconds)
-#dst 风扇转速更新周期(毫秒)
+#dst 风扇转速更新周期（毫秒）
 #end
 #src Temperature hysteresis (in °C)
-#dst 温度迟滞(°C)
+#dst 温度迟滞（°C）
 #end
 #src Temperature hysteresis (in 癈)
-#dst 温度迟滞(°C)
+#dst 温度迟滞（°C）
 #end
 #src Force fan speed update on each period
-#dst 在每个周期强制更新风扇转速
+#dst 每个周期强制更新风扇转速
 #end
 
 #src Monitoring
@@ -125,16 +125,16 @@
 #dst 硬件监控属性
 #end
 #src Hardware polling period (in milliseconds)
-#dst 硬件轮询周期(毫秒)
+#dst 硬件轮询周期（毫秒）
 #end
 #src Hardware monitoring history logging properties
-#dst 硬件监控历史记录属性
+#dst 硬件监控日志设置
 #end
 #src Browse
 #dst 浏览
 #end
 #src Stop logging when log size exceeds this value (in MB)
-#dst 当日志大小超过此值时停止记录(单位:MB)
+#dst 日志超过此大小时停止记录（MB）
 #end
 #src Recreate existing log files
 #dst 覆盖已有日志文件
@@ -152,7 +152,7 @@
 #dst 在 OSD 中显示
 #end
 #src Show in Logitech keyboard LCD display
-#dst 在罗技键盘 LCD 显示屏上显示
+#dst 在罗技键盘 LCD 上显示
 #end
 #src Show in tray icon
 #dst 在托盘图标中显示
@@ -162,7 +162,7 @@
 #dst 屏幕显示
 #end
 #src Global On-Screen Display hotkeys
-#dst 全局屏幕显示热键
+#dst OSD 全局热键
 #end
 #src Toggle On-Screen Display
 #dst 切换 OSD 显示
@@ -228,7 +228,7 @@
 #dst 显示用户界面工具提示
 #end
 #src Show user interface hints
-#dst 显示用户界面提示
+#dst 显示界面提示消息
 #end
 #src Single tray icon mode
 #dst 单托盘图标模式
@@ -238,13 +238,13 @@
 #end
 
 #src Screen capture
-#dst 屏幕捕获
+#dst 截图
 #end
 #src Global screen capture hotkeys
-#dst 全局屏幕捕获热键
+#dst 截图全局热键
 #end
 #src Screen capture properties
-#dst 屏幕捕获属性
+#dst 截图设置
 #end
 #src Screenshot format
 #dst 截图格式
@@ -305,7 +305,7 @@
 #dst 视频文件夹
 #end
 #src Video capture compatibility properties
-#dst 视频捕获兼容性属性
+#dst 视频捕获兼容性设置
 #end
 #src Multithreaded optimization
 #dst 多线程优化
@@ -356,13 +356,13 @@
 #dst 自动选择
 #end
 #src DirectSound capture device
-#dst DirectSound 捕获设备
+#dst DirectSound 录音设备
 #end
 #src WASAPI playback device
 #dst WASAPI 播放设备
 #end
 #src WASAPI capture device
-#dst WASAPI 捕获设备
+#dst WASAPI 录音设备
 #end
 #src Audio source #1
 #dst 音频源 #1
@@ -384,7 +384,7 @@
 #dst 启用硬件控制和监控
 #end
 #src Enable low-level IO driver
-#dst 启用低层 IO 驱动
+#dst 启用底层 I/O 驱动
 #end
 #src reference design
 #dst 公版设计
@@ -473,7 +473,7 @@
 #dst 柱状图
 #end
 #src text, graph
-#dst 文本, 图表
+#dst 文本和图表
 #end
 #src Framerate limiter compatibility properties
 #dst 帧率限制器兼容性属性
@@ -545,7 +545,7 @@
 #dst 传统
 #end
 #src layered with colorkey
-#dst 颜色键分层
+#dst 色键分层
 #end
 #src layered with alpha
 #dst Alpha 分层
@@ -572,10 +572,10 @@
 #dst 预录缓冲区限制
 #end
 #src sec or
-#dst 秒 或
+#dst 秒或
 #end
 #src MB in
-#dst MB 于
+#dst MB 存入
 #end
 #src RAM
 #dst 内存
@@ -638,10 +638,10 @@
 #dst 屏幕显示布局
 #end
 #src Active layout selection
-#dst 活动布局选择
+#dst 选择当前布局
 #end
 #src Active layout properties
-#dst 活动布局属性
+#dst 当前布局属性
 #end
 #src Reset
 #dst 重置
@@ -659,10 +659,10 @@
 #dst 变量槽
 #end
 #src Add alignment
-#dst 添加对齐
+#dst 添加对齐方式
 #end
 #src Width (in characters)
-#dst 宽度(字符数)
+#dst 宽度（字符数）
 #end
 #src Type
 #dst 类型
@@ -674,10 +674,10 @@
 #dst 右
 #end
 #src Add size
-#dst 添加大小
+#dst 添加字号
 #end
 #src Size (in percents)
-#dst 大小(百分比)
+#dst 字号（百分比）
 #end
 #src Style
 #dst 样式
@@ -695,7 +695,7 @@
 #dst 报警设置
 #end
 #src Timeout (in milliseconds)
-#dst 超时(毫秒)
+#dst 报警延迟（毫秒）
 #end
 #src Play sound on alarm
 #dst 报警时播放声音

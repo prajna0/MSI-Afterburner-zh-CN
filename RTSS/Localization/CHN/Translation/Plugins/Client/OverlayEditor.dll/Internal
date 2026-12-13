@@ -215,10 +215,10 @@
 #dst CPU功耗
 #end
 #src Failed to initialize Direct3D!
-#dst 初始化Direct3D失败!
+#dst 无法初始化 Direct3D。
 #end
 #src nameless
-#dst 无名
+#dst 未命名
 #end
 #src Overlay editor
 #dst 叠加层编辑器
@@ -227,10 +227,10 @@
 #dst 叠加层编辑器 - %s
 #end
 #src Undo / Redo : %d / %d
-#dst 撤销 / 重做 : %d / %d
+#dst 撤销 / 重做：%d / %d
 #end
 #src Undo : %d
-#dst 撤销 :  %d
+#dst 撤销：%d
 #end
 #src Undo / Redo
 #dst 撤销 / 重做
@@ -251,7 +251,7 @@
 #dst 叠加层布局文件 (*.ovl)|*.ovl||
 #end
 #src PNG image files (*.png)|*.png||
-#dst PNG图像文件 (*.png)|*.png||
+#dst PNG 图像文件 (*.png)|*.png||
 #end
 #src Warning! This will set your On-Screen Display rendering mode, raster font and zoom settings to layout creator's ones. Do you want to continue?
 #dst 此操作会将 OSD 渲染模式、光栅字体和缩放设为布局作者使用的设置。是否继续？
@@ -269,19 +269,19 @@
 #dst 单元格
 #end
 #src <nameless>
-#dst <无名>
+#dst <未命名>
 #end
 #src <separator>
 #dst <分隔符>
 #end
 #src <no binding>
-#dst <无绑定>
+#dst <未绑定>
 #end
 #src Internal HAL
 #dst 内部硬件抽象层
 #end
 #src Windows performance counter
-#dst Windows性能计数器
+#dst Windows 性能计数器
 #end
 #src Layer %d of %d\tPos (%s, %s)\tExt (%d, %d)
 #dst 图层 %d / %d\t位置 (%s, %s)\t尺寸 (%d, %d)

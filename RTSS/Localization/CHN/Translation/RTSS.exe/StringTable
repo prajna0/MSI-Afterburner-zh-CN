@@ -1,38 +1,38 @@
 #src %s skin has been successfully compiled!
-#dst %s 的皮肤已经成功编译了！
+#dst 已成功编译 %s 皮肤。
 #end
 #src Failed to compile %s skin!
-#dst 无法编译 %s 的皮肤!
+#dst 编译 %s 皮肤失败。
 #end
 #src %s skin has been successfully decompiled!
-#dst %s 皮肤已经成功的反编译了！
+#dst 已成功反编译 %s 皮肤。
 #end
 #src Failed to decompile %s skin!
-#dst 无法反编译 %s 的皮肤!
+#dst 反编译 %s 皮肤失败。
 #end
 #src Failed to load %s skin!
-#dst 加载 %s 皮肤失败!
+#dst 加载 %s 皮肤失败。
 #end
 #src Some of %PRODUCTNAME% components are expired, missing or corrupted!
-#dst %PRODUCTNAME% 部分组件已过期，丢失或损坏!
+#dst %PRODUCTNAME% 的部分组件已过期、缺失或损坏。
 #end
 #src Failed to load %s skin, reverting to default skin!
-#dst 加载 %s 皮肤失败，恢复为默认皮肤！
+#dst 加载 %s 皮肤失败，正在恢复默认皮肤。
 #end
 #src Unsupported %s skin file format!
-#dst 不支持的 %s 皮肤文件格式！
+#dst 不支持 %s 皮肤的文件格式。
 #end
 #src Failed to initialize main window with %s skin, reverting to default skin!
-#dst 无法使用 %s 皮肤初始化主窗口，恢复为默认皮肤！
+#dst 无法使用 %s 皮肤初始化主窗口，正在恢复默认皮肤。
 #end
 #src Failed to initialize main window!
-#dst 无法初始化主窗口！
+#dst 无法初始化主窗口。
 #end
 #src Beta %d
 #dst 测试版 %d
 #end
 #src compiled on %d-%m-%Y %H:%M:%S
-#dst 编译于 %d-%m-%Y %H:%M:%S
+#dst 编译于 %Y-%m-%d %H:%M:%S
 #end
 #src expires on %s
 #dst 于 %s 到期
@@ -44,19 +44,19 @@
 #dst 提示：%PRODUCTNAME% 已最小化到系统托盘。点击托盘图标可重新显示 %PRODUCTNAME% 窗口。
 #end
 #src Failed to restore main window DIB cache!
-#dst 无法恢复主窗口DIB缓存！
+#dst 无法恢复主窗口的 DIB 缓存。
 #end
 #src CTaskSchedulerInterface::%s failed with error code %d!
-#dst CTaskSchedulerInterface::%s 失败，错误代码 %d
+#dst CTaskSchedulerInterface::%s 失败，错误代码：%d
 #end
 #src %PRODUCTNAME% properties
 #dst %PRODUCTNAME% 属性
 #end
 #src Resource file copy has been successfully saved to %s!
-#dst 资源文件副本已成功保存到 %s!
+#dst 资源文件副本已保存到 %s。
 #end
 #src Failed to save resource file copy to %s!
-#dst 无法将资源文件副本保存到 %s !
+#dst 无法将资源文件副本保存到 %s。
 #end
 #src Executable files (*.exe)|*.exe||
 #dst 可执行文件(*.exe)|*.exe||
@@ -68,31 +68,31 @@
 #dst 当前已是最新版本。
 #end
 #src %PRODUCTNAME% v%s is available for download. Do you want to open the download page now?
-#dst %PRODUCTNAME% v%s 可供下载。您要立即打开下载页面吗？
+#dst %PRODUCTNAME% v%s 已可下载。是否立即打开下载页面？
 #end
 #src Cannot retrieve update information from the update server!
-#dst 无法从更新服务器获取更新信息！
+#dst 无法从更新服务器获取更新信息。
 #end
 #src Cannot establish connection with the update server!
-#dst 无法与更新服务器建立连接！
+#dst 无法连接到更新服务器。
 #end
 #src cannot open internet connection
-#dst 无法打开互联网连接
+#dst 无法建立网络连接
 #end
 #src cannot open server connection
-#dst 无法打开与服务器的连接
+#dst 无法连接到服务器
 #end
 #src cannot open HTTP request
-#dst 无法创建HTTP请求
+#dst 无法创建 HTTP 请求
 #end
 #src cannot send HTTP request
-#dst 无法发送HTTP请求
+#dst 无法发送 HTTP 请求
 #end
 #src cannot query HTTP info
-#dst 无法查询HTTP信息
+#dst 无法查询 HTTP 信息
 #end
 #src proxy authentification required
-#dst 代理需要身份验证
+#dst 代理服务器需要身份验证
 #end
 #src cannot read file
 #dst 无法读取文件
@@ -101,13 +101,13 @@
 #dst 未知原因 %d
 #end
 #src Reason : %s, error code %d
-#dst 原因: %s, 错误代码 %d
+#dst 原因：%s，错误代码：%d
 #end
 #src Last checked on %A, %B %d, %Y, %H:%M:%S
 #dst 上次检查于 %Y-%m-%d %H:%M:%S
 #end
 #src Reboot is required to finalize %PRODUCTNAME% installation!
-#dst 需要重新启动才能完成 %PRODUCTNAME% 的安装!
+#dst 请重启电脑以完成 %PRODUCTNAME% 的安装。
 #end
 #src Some system components cannot be hooked right now. It is strongly recommended to restart application.
 #dst 暂时无法挂钩部分系统组件。强烈建议重启应用程序。
@@ -125,7 +125,7 @@
 #dst 不透明度 %d%%
 #end
 #src Please enter integer value in %d-%d range!
-#dst 请输入 %d-%d  范围内的整数值！
+#dst 请输入 %d 到 %d 之间的整数。
 #end
 #src Active 3D application
 #dst 当前 3D 应用程序
@@ -149,7 +149,7 @@
 #dst 找不到 %s，安装已损坏！
 #end
 #src Warning! This version expires on %A, %B %d, %Y, %H:%M:%S!
-#dst 警告！此版本的到期时间为 %A, %B %d, %Y, %H:%M:%S。
+#dst 警告！此版本将于 %Y-%m-%d %H:%M:%S 到期。
 #end
 #src The changes you've made will be applied after restarting %PRODUCTNAME%.  Do you want to restart it now?
 #dst 更改将在重启 %PRODUCTNAME% 后生效。是否立即重启？

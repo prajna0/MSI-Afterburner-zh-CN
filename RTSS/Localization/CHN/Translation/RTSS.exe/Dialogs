@@ -11,7 +11,7 @@
 #dst 更新检查
 #end
 #src Check for available product updates
-#dst 检查可用的软件更新
+#dst 检查软件更新
 #end
 #src Check for available product beta versions
 #dst 同时检查测试版
@@ -65,7 +65,7 @@
 #dst 帧率平均区间（毫秒）
 #end
 #src Refresh period (in milliseconds)
-#dst 刷新周期（以毫秒为单位）
+#dst 刷新周期（毫秒）
 #end
 #src Display integer framerate
 #dst 以整数显示帧率
@@ -116,7 +116,7 @@
 #dst 兼容性
 #end
 #src Enable dedicated encoder server service
-#dst 启用专用编码服务器服务
+#dst 启用专用编码服务
 #end
 #src 32-bit
 #dst 32 位
@@ -149,7 +149,7 @@
 #dst 使用 Microsoft Detours 进行 API 挂钩
 #end
 #src Injection delay (in milliseconds)
-#dst 注入延迟（以毫秒为单位）
+#dst 注入延迟（毫秒）
 #end
 #src Reset cache
 #dst 重置缓存
@@ -201,7 +201,7 @@
 #dst 色键分层
 #end
 #src layered with alpha
-#dst 透明度分层
+#dst Alpha 分层
 #end
 #src Skin transparency
 #dst 皮肤透明度
