@@ -1,4 +1,4 @@
-显示自身统计信息
+显示自身统计
 %PRODUCTNAME% 收集系统中各个 3D 应用程序的帧率统计数据，供 RivaTuner、HIS iTurbo、EVGA Precision 和 MSI Afterburner 等客户端使用。它还提供屏幕显示（OSD）、截图和 3D 应用程序检测等功能。
 %PRODUCTNAME% 也可独立监控帧率。开启此选项后，无需运行其他客户端，%PRODUCTNAME% 就能在 OSD 中显示自身统计的帧率数据。
 当客户端使用 %PRODUCTNAME% 录制视频时，开启此选项还可在录制指示器旁显示视频时长、文件大小、每帧的压缩比和压缩耗时。
