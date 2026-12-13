@@ -140,7 +140,7 @@
 #dst 添加排除项
 #end
 #src Required DirectX runtimes are not installed! On-Screen Display may not function properly!
-#dst 缺少所需的 DirectX 运行库，屏幕显示（OSD）可能无法正常工作。
+#dst 缺少所需的 DirectX 运行库，屏幕显示 (OSD) 可能无法正常工作。
 #end
 #src %s components cannot be hooked right now. It is strongly recommended to restart application.
 #dst 暂时无法挂钩 %s 组件。强烈建议重启应用程序。

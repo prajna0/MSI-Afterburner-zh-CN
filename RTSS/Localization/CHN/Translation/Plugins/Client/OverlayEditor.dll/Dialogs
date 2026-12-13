@@ -38,13 +38,13 @@
 #dst 图像模板属性
 #end
 #src Image height, in pixels or symbols if negative
-#dst 图像高度（正值为像素，负值为字符数）
+#dst 图像高度 (正值为像素，负值为字符数)
 #end
 #src Sprite animation minimum, in data source units
-#dst 子图动画最小值（数据源单位）
+#dst 子图动画最小值 (数据源单位)
 #end
 #src Sprite animation maximum, in data source units
-#dst 子图动画最大值（数据源单位）
+#dst 子图动画最大值 (数据源单位)
 #end
 #src Sprite animation bias
 #dst 子图动画偏移
@@ -56,16 +56,16 @@
 #dst 最大旋转角度
 #end
 #src Sprite X, in pixels
-#dst 子图 X 坐标（像素）
+#dst 子图 X 坐标 (像素)
 #end
 #src Sprite Y, in pixels
-#dst 子图 Y 坐标（像素）
+#dst 子图 Y 坐标 (像素)
 #end
 #src Sprite width, in pixels
-#dst 子图宽度（像素）
+#dst 子图宽度 (像素)
 #end
 #src Sprite height, in pixels
-#dst 子图高度（像素）
+#dst 子图高度 (像素)
 #end
 #src Rotation angle
 #dst 旋转角度
@@ -89,22 +89,22 @@
 #dst 图表模板属性
 #end
 #src Graph height, in pixels or symbols if negative
-#dst 图表高度（正值为像素，负值为字符数）
+#dst 图表高度 (正值为像素，负值为字符数)
 #end
 #src Graph margin, in pixels
-#dst 图表边距（像素）
+#dst 图表边距 (像素)
 #end
 #src Graph minimum, in data source units
-#dst 图表最小值（数据源单位）
+#dst 图表最小值 (数据源单位)
 #end
 #src Graph maximum, in data source units
-#dst 图表最大值（数据源单位）
+#dst 图表最大值 (数据源单位)
 #end
 #src Range minimum, in data source units
-#dst 范围下限（数据源单位）
+#dst 范围下限 (数据源单位)
 #end
 #src Range maximum, in data source units
-#dst 范围上限（数据源单位）
+#dst 范围上限 (数据源单位)
 #end
 #src Autoscale graph
 #dst 自动缩放图表
@@ -170,13 +170,13 @@
 #dst 使用自定义背景颜色
 #end
 #src Border, in pixels, inner or outer if negative
-#dst 边框（像素，正值向内，负值向外）
+#dst 边框 (像素，正值向内，负值向外)
 #end
 #src Text size, in percents
-#dst 文字大小（百分比）
+#dst 文字大小 (百分比)
 #end
 #src Text alignment, in symbols, left or right if negative
-#dst 文本对齐宽度（字符数，负值右对齐）
+#dst 文本对齐宽度 (字符数，负值右对齐)
 #end
 #src Use fixed size alignment
 #dst 使用固定宽度对齐
@@ -287,7 +287,7 @@
 #dst 环境变量
 #end
 #src Refresh period, in milliseconds
-#dst 刷新周期（毫秒）
+#dst 刷新周期 (毫秒)
 #end
 #src Lock user settings
 #dst 锁定用户设置
@@ -314,10 +314,10 @@
 #dst 值
 #end
 #src Cell size, in percents
-#dst 单元格大小（百分比）
+#dst 单元格大小 (百分比)
 #end
 #src Cell alignment, in symbols
-#dst 单元格对齐宽度（字符数）
+#dst 单元格对齐宽度 (字符数)
 #end
 #src Table edit mode
 #dst 表格编辑方式
@@ -392,10 +392,10 @@
 #dst 超文本
 #end
 #src Graph width, in pixels or symbols if negative
-#dst 图表宽度（正值为像素，负值为字符数）
+#dst 图表宽度 (正值为像素，负值为字符数)
 #end
 #src Image width, in pixels or symbols if negative
-#dst 图像宽度（正值为像素，负值为字符数）
+#dst 图像宽度 (正值为像素，负值为字符数)
 #end
 #src PresentMon sensor properties
 #dst PresentMon 传感器属性

@@ -212,10 +212,10 @@
 #dst RAM
 #end
 #src Prerecord buffer time limit, in seconds
-#dst 预录缓冲区时长上限（秒）
+#dst 预录缓冲区时长上限 (秒)
 #end
 #src Prerecord buffer size limit, in MB
-#dst 预录缓冲区大小上限（MB）
+#dst 预录缓冲区大小上限 (MB)
 #end
 #src Enable automatic prerecording mode
 #dst 启用自动预录模式
@@ -260,7 +260,7 @@
 #dst 说明
 #end
 #src Target profile (leave blank for global)
-#dst 目标配置文件（留空为全局）
+#dst 目标配置文件 (留空为全局)
 #end
 #src Target profile property
 #dst 目标配置文件属性

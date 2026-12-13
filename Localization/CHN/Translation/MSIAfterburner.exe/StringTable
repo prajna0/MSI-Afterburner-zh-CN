@@ -72,11 +72,11 @@
 #end
 
 #src Emulated %s on %s GPU
-#dst 模拟 %s（基于 %s GPU）
+#dst 模拟 %s (基于 %s GPU)
 #end
 
 #src %s on %s GPU
-#dst %s（基于 %s GPU）
+#dst %s (基于 %s GPU)
 #end
 
 #src %-20s : %s
@@ -188,7 +188,7 @@
 #end
 
 #src Additional server process has been loaded for the first time. The server is automatically loaded by MSI Afterburner as soon as you enable the functionality depending on it. Such functionality includes but not limited to automatic profiles management, screen capture, framerate monitoring and On-Screen Display rendering. When the server is loaded, you may check which MSI Afterburner modules are connected to it as the clients by clicking <i> button.
-#dst 已首次启动辅助服务器进程。启用自动配置文件管理、截图、帧率监控或屏幕显示（OSD）等功能时，MSI Afterburner 会自动启动该服务器。点击 <i> 按钮可查看当前连接到服务器的 MSI Afterburner 模块。
+#dst 已首次启动辅助服务器进程。启用自动配置文件管理、截图、帧率监控或屏幕显示 (OSD) 等功能时，MSI Afterburner 会自动启动该服务器。点击 <i> 按钮可查看当前连接到服务器的 MSI Afterburner 模块。
 #end
 
 #src Profile %d applied
@@ -320,7 +320,7 @@
 #end
 
 #src Logging to %s (%I64u bytes)
-#dst 正在写入 %s（%I64u 字节）
+#dst 正在写入 %s (%I64u 字节)
 #end
 
 #src RivaTuner hardware monitoring log files (*.hml)|*.hml|All files (*.*)|*.*||
@@ -1005,7 +1005,7 @@
 #end
 
 #src Width (embedded)
-#dst 宽度（嵌入）
+#dst 宽度 (嵌入)
 #end
 
 #src Top graphs

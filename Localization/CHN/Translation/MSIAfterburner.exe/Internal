@@ -230,13 +230,13 @@
 #dst GPU%d SLI 同步限制
 #end
 #src Frequency, MHz
-#dst 频率（MHz）
+#dst 频率 (MHz)
 #end
 #src Voltage, mV
-#dst 电压（mV）
+#dst 电压 (mV)
 #end
 #src Power, %
-#dst 功耗（%）
+#dst 功耗 (%)
 #end
 #src OC Scanner
 #dst OC Scanner
