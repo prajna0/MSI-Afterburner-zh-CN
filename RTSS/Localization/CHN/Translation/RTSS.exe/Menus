@@ -5,7 +5,7 @@
 #dst 退出
 #end
 #src Capture screenshot
-#dst 获取截图
+#dst 截取屏幕
 #end
 #src Load
 #dst 载入

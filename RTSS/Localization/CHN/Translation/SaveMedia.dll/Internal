@@ -8,7 +8,7 @@
 #dst %s\n\n%dx%d：启动编码失败！\n\n错误代码：%s！
 #end
 #src Failed to capture frame!
-#dst 无法捕获帧!
+#dst 无法捕获画面。
 #end
 #src Failed to get encoder caps!
 #dst 无法获取编码器支持的功能！

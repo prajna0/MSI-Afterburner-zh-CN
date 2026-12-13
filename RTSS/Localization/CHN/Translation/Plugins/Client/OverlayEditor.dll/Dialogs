@@ -2,7 +2,7 @@
 #dst 添加嵌入对象
 #end
 #src Data source
-#dst 数据来源
+#dst 数据源
 #end
 #src Text table
 #dst 文本表格
@@ -32,13 +32,13 @@
 #dst 嵌入动画图像设置
 #end
 #src Image template
-#dst 图片模板
+#dst 图像模板
 #end
 #src Image template properties
-#dst 图片模板属性
+#dst 图像模板属性
 #end
 #src Image height, in pixels or symbols if negative
-#dst 高度，单位为像素，如果为负数则为字符
+#dst 图像高度（正值为像素，负值为字符数）
 #end
 #src Sprite animation minimum, in data source units
 #dst 子图动画最小值（数据源单位）
@@ -80,34 +80,34 @@
 #dst 缩放图像以适应图层尺寸
 #end
 #src Embedded graph settings
-#dst 嵌入式图形设置
+#dst 嵌入图表设置
 #end
 #src Graph template
-#dst 图形模板
+#dst 图表模板
 #end
 #src Graph template properties
-#dst 图形模板属性
+#dst 图表模板属性
 #end
 #src Graph height, in pixels or symbols if negative
-#dst 图形高度, 单位为像素，如果为负数则为字符
+#dst 图表高度（正值为像素，负值为字符数）
 #end
 #src Graph margin, in pixels
-#dst 图形边距，以像素为单位
+#dst 图表边距（像素）
 #end
 #src Graph minimum, in data source units
-#dst 图形最小值，以数据源为单位
+#dst 图表最小值（数据源单位）
 #end
 #src Graph maximum, in data source units
-#dst 图形最大值，以数据源为单位
+#dst 图表最大值（数据源单位）
 #end
 #src Range minimum, in data source units
-#dst 范围最小值，以数据源为单位
+#dst 范围下限（数据源单位）
 #end
 #src Range maximum, in data source units
-#dst 范围最大值，以数据源为单位
+#dst 范围上限（数据源单位）
 #end
 #src Autoscale graph
-#dst 自动缩放图形
+#dst 自动缩放图表
 #end
 #src Graph style
 #dst 图表样式
@@ -125,16 +125,16 @@
 #dst 范围条形图
 #end
 #src Graph background
-#dst 图形背景
+#dst 图表背景
 #end
 #src enabled
 #dst 启用
 #end
 #src disabled
-#dst 已禁用
+#dst 禁用
 #end
 #src Graph orientation
-#dst 图形定向
+#dst 图表朝向
 #end
 #src horizontal
 #dst 水平
@@ -143,7 +143,7 @@
 #dst 垂直
 #end
 #src Graph direction
-#dst 图形方向
+#dst 图表方向
 #end
 #src normal
 #dst 正常
@@ -173,7 +173,7 @@
 #dst 边框（像素，正值向内，负值向外）
 #end
 #src Text size, in percents
-#dst 文字大小，以百分比为单位
+#dst 文字大小（百分比）
 #end
 #src Text alignment, in symbols, left or right if negative
 #dst 文本对齐宽度（字符数，负值右对齐）
@@ -287,7 +287,7 @@
 #dst 环境变量
 #end
 #src Refresh period, in milliseconds
-#dst 更新周期，以毫秒为单位
+#dst 刷新周期（毫秒）
 #end
 #src Lock user settings
 #dst 锁定用户设置
@@ -299,7 +299,7 @@
 #dst 嵌入图像
 #end
 #src Ping address
-#dst Ping地址
+#dst Ping 地址
 #end
 #src Select sprite
 #dst 选择子图
@@ -314,7 +314,7 @@
 #dst 值
 #end
 #src Cell size, in percents
-#dst 单元格大小，百分比
+#dst 单元格大小（百分比）
 #end
 #src Cell alignment, in symbols
 #dst 单元格对齐宽度（字符数）
@@ -347,10 +347,10 @@
 #dst 单元格文本
 #end
 #src Add new text table cells
-#dst 添加新的文本表单元格
+#dst 添加表格单元格
 #end
 #src Add cells to new line
-#dst 添加单元格到新行
+#dst 将单元格添加到新行
 #end
 #src Add separator
 #dst 添加分隔符

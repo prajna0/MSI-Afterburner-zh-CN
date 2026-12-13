@@ -14,5 +14,5 @@
 #dst 通过 %s 在设备 4 上进行硬件加速
 #end
 #src Intel QuickSync H.264 %s, async depth %d
-#dst Intel QuickSync H.264 %s, 异步深度 %d
+#dst Intel QuickSync H.264 %s，异步深度 %d
 #end

@@ -68,7 +68,7 @@
 #dst 帧率限制器
 #end
 #src Enable framerate limter
-#dst 启用帧率限制
+#dst 启用帧率限制器
 #end
 #src Disable framerate limiter
 #dst 禁用帧率限制器
@@ -80,16 +80,16 @@
 #dst 截图
 #end
 #src Screen capture
-#dst 捕获屏幕截图
+#dst 截取屏幕
 #end
 #src Screen capture properties
-#dst 屏幕截图属性
+#dst 截图设置
 #end
 #src Screenshot format
-#dst 屏幕截图格式
+#dst 截图格式
 #end
 #src Screenshots folder
-#dst 屏幕截图文件夹
+#dst 截图文件夹
 #end
 #src Browse
 #dst 浏览
@@ -134,7 +134,7 @@
 #dst 桌面
 #end
 #src 3D application
-#dst 3D应用程序
+#dst 3D 应用程序
 #end
 #src Frame size
 #dst 录制尺寸
@@ -185,22 +185,22 @@
 #dst 没有设备
 #end
 #src Audio source #1
-#dst 音频源#1
+#dst 音频源 #1
 #end
 #src Audio source #2
-#dst 音频源#2
+#dst 音频源 #2
 #end
 #src Push-To-Talk hotkey
 #dst 按键通话热键
 #end
 #src There are no devices available
-#dst 没有可用的设备
+#dst 没有可用设备
 #end
 #src Use dedicated encoder server
-#dst 使用专用编码器服务器
+#dst 使用专用编码服务器
 #end
 #src Video prerecording properties
-#dst 视频预录制属性
+#dst 视频预录设置
 #end
 #src Prerecord buffer location
 #dst 预录缓冲区位置
@@ -212,10 +212,10 @@
 #dst RAM
 #end
 #src Prerecord buffer time limit, in seconds
-#dst 预录制缓冲区时间限制（以秒为单位）
+#dst 预录缓冲区时长上限（秒）
 #end
 #src Prerecord buffer size limit, in MB
-#dst 预录制缓冲区大小限制，以MB为单位
+#dst 预录缓冲区大小上限（MB）
 #end
 #src Enable automatic prerecording mode
 #dst 启用自动预录模式
@@ -281,13 +281,13 @@
 #dst 自定义
 #end
 #src Set 60 FPS framerate limit
-#dst 设置60 FPS帧速率限制
+#dst 将帧率上限设为 60 FPS
 #end
 #src Increase framerate limit
-#dst 增加帧率限制
+#dst 提高帧率上限
 #end
 #src Decrease framerate limit
-#dst 降低帧率限制
+#dst 降低帧率上限
 #end
 #src Increase Scanline Sync index
 #dst 增加扫描线同步索引

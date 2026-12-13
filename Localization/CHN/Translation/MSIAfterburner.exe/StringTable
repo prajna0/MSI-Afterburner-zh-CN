@@ -1,21 +1,21 @@
 #src Failed to compile %s skin!
-#dst 编译 %s 皮肤失败!
+#dst 编译 %s 皮肤失败。
 #end
 
 #src %s skin has been successfully compiled!
-#dst %s 皮肤已成功编译!
+#dst 已成功编译 %s 皮肤。
 #end
 
 #src %s skin has been successfully decompiled!
-#dst %s 皮肤已成功反编译!
+#dst 已成功反编译 %s 皮肤。
 #end
 
 #src Failed to decompile %s skin!
-#dst 反编译 %s 皮肤失败!
+#dst 反编译 %s 皮肤失败。
 #end
 
 #src Failed to load %s skin!
-#dst 加载 %s 皮肤失败!
+#dst 加载 %s 皮肤失败。
 #end
 
 #src Failed to load %s.sys driver!
@@ -31,11 +31,11 @@
 #end
 
 #src Failed to load %s skin, reverting to default skin!
-#dst 加载 %s 皮肤失败,恢复为默认皮肤!
+#dst 加载 %s 皮肤失败，正在恢复默认皮肤。
 #end
 
 #src Unsupported %s skin file format!
-#dst 不支持的 %s 皮肤文件格式!
+#dst 不支持 %s 皮肤的文件格式。
 #end
 
 #src Your current system state has been used to build Hardware Emulation Layer. The application will function through HEL after the next restart.
@@ -51,11 +51,11 @@
 #end
 
 #src Failed to initialize main window with %s skin, reverting to default skin!
-#dst 使用 %s 皮肤初始化主窗口失败,恢复为默认皮肤!
+#dst 无法使用 %s 皮肤初始化主窗口，正在恢复默认皮肤。
 #end
 
 #src Failed to initialize main window!
-#dst 初始化主窗口失败!
+#dst 无法初始化主窗口。
 #end
 
 #src Sorry, the fan speed curve you've defined doesn't appear to be valid! It is not allowed to define a curve causing fan speed to decrease with increasing temperature!
@@ -132,7 +132,7 @@
 #end
 
 #src Select a graph to access graph properties
-#dst 选择图表以访问图表属性
+#dst 选择图表以查看其属性
 #end
 
 #src %s graph properties
@@ -140,7 +140,7 @@
 #end
 
 #src Tick checkmark to activate the graph and access graph properties
-#dst 勾选以激活图表并访问图表属性
+#dst 勾选图表后即可设置其属性
 #end
 
 #src Updating %d graph(s) with %d ms period, polling time : %.3f ms, GUI time : %.3f ms
@@ -148,7 +148,7 @@
 #end
 
 #src Updating fan speed(s) with %d ms period, update time : %.3f ms
-#dst 正在以 %d 毫秒周期更新风扇转速,更新时间:%.3f 毫秒
+#dst 每 %d 毫秒更新一次风扇转速，本次耗时 %.3f 毫秒
 #end
 
 #src Bitmap cache flushed
@@ -160,7 +160,7 @@
 #end
 
 #src Failed to restore main window DIB cache!
-#dst 恢复主窗口 DIB 缓存失败!
+#dst 无法恢复主窗口的 DIB 缓存。
 #end
 
 #src MSI Afterburner properties
@@ -188,7 +188,7 @@
 #end
 
 #src Additional server process has been loaded for the first time. The server is automatically loaded by MSI Afterburner as soon as you enable the functionality depending on it. Such functionality includes but not limited to automatic profiles management, screen capture, framerate monitoring and On-Screen Display rendering. When the server is loaded, you may check which MSI Afterburner modules are connected to it as the clients by clicking <i> button.
-#dst 附加服务器进程已首次加载。当您启用依赖它的功能时,MSI Afterburner 会自动加载该服务器。此类功能包括但不限于自动配置文件管理、屏幕捕获、帧率监控和屏幕显示渲染。当服务器加载后,您可以点击 <i> 按钮查看哪些 MSI Afterburner 模块作为客户端连接到它。
+#dst 已首次启动辅助服务器进程。启用自动配置文件管理、截图、帧率监控或屏幕显示（OSD）等功能时，MSI Afterburner 会自动启动该服务器。点击 <i> 按钮可查看当前连接到服务器的 MSI Afterburner 模块。
 #end
 
 #src Profile %d applied
@@ -228,15 +228,15 @@
 #end
 
 #src screen capture module
-#dst 屏幕捕获模块
+#dst 截图模块
 #end
 
 #src You've activated user defined software automatic fan control mode for the first time. Please take a note that you can redefine the fan speed curve for this mode via advanced MSI Afterburner properties. Do you want to go to advanced properties and edit the curve right now?
-#dst 您已首次激活用户自定义软件自动风扇控制模式。请注意,您可以通过 MSI Afterburner 高级属性重新定义此模式的风扇转速曲线。是否要立即转到高级属性并编辑曲线?
+#dst 您首次启用了自定义风扇曲线。是否立即打开 MSI Afterburner 高级属性编辑曲线？
 #end
 
 #src Warning! You are trying to display too many text information in the On-Screen Display. Displayed text will be truncated causing some information to be lost, it is recommended to disable On-Screen Display output for some unnecessary hardware monitoring graphs. Do you want to do it right now?
-#dst 警告!您正在尝试在屏幕显示中显示过多文本信息。显示的文本将被截断,导致部分信息丢失,建议禁用一些不必要的硬件监控图表的屏幕显示输出。是否要立即执行此操作?
+#dst OSD 中的文字过多，部分内容将无法完整显示。建议关闭不需要的监控图表的 OSD 输出。是否现在调整？
 #end
 
 #src in %s
@@ -260,7 +260,7 @@
 #end
 
 #src Min
-#dst 最小
+#dst 最小值
 #end
 
 #src Max
@@ -272,7 +272,7 @@
 #end
 
 #src expires on %s
-#dst 在 %s 过期
+#dst 于 %s 到期
 #end
 
 #src Hardware monitor is paused
@@ -280,27 +280,27 @@
 #end
 
 #src %s localization creator
-#dst %s 本地化创建者
+#dst %s 语言包作者
 #end
 
 #src MSI Afterburner %s localization feedback
-#dst MSI Afterburner %s 本地化反馈
+#dst MSI Afterburner %s 语言包反馈
 #end
 
 #src Profiles modification locked
-#dst 配置文件修改已锁定
+#dst 已锁定配置文件，无法修改
 #end
 
 #src Profiles modification unlocked
-#dst 配置文件修改已解锁
+#dst 已解锁配置文件，可以修改
 #end
 
 #src Resource file copy has been successfully saved to %s!
-#dst 资源文件副本已成功保存到 %s!
+#dst 资源文件副本已保存到 %s。
 #end
 
 #src Failed to save resource file copy to %s!
-#dst 无法将资源文件副本保存到 %s!
+#dst 无法将资源文件副本保存到 %s。
 #end
 
 #src Log session started
@@ -320,7 +320,7 @@
 #end
 
 #src Logging to %s (%I64u bytes)
-#dst 正在记录到 %s(%I64u 字节)
+#dst 正在写入 %s（%I64u 字节）
 #end
 
 #src RivaTuner hardware monitoring log files (*.hml)|*.hml|All files (*.*)|*.*||
@@ -332,7 +332,7 @@
 
 
 #src compiled on %d-%m-%Y %H:%M:%S
-#dst 编译于 %d-%m-%Y %H:%M:%S
+#dst 编译于 %Y-%m-%d %H:%M:%S
 #end
 
 #src Voltage defaults captured
@@ -340,15 +340,15 @@
 #end
 
 #src Failed to initialize hotkey handler, global hotkeys will not function properly!
-#dst 初始化热键处理程序失败,全局热键将无法正常工作!
+#dst 初始化热键处理程序失败，全局热键可能无法正常使用。
 #end
 
 #src Please select target folder for screen capture
-#dst 请选择屏幕捕获的目标文件夹
+#dst 请选择保存截图的文件夹
 #end
 
 #src CTaskSchedulerInterface::%s failed with error code %d!
-#dst CTaskSchedulerInterface::%s 失败,错误代码 %d!
+#dst CTaskSchedulerInterface::%s 失败，错误代码：%d
 #end
 
 #src Beta %d
@@ -356,15 +356,15 @@
 #end
 
 #src On-Screen Display Server is blocked
-#dst 屏幕显示服务器被阻止
+#dst OSD 服务器已被屏蔽
 #end
 
 #src Screenshot captured
-#dst 屏幕截图已捕获
+#dst 已截图
 #end
 
 #src Please select target folder for video capture
-#dst 请选择视频捕获的目标文件夹
+#dst 请选择保存视频的文件夹
 #end
 
 #src video capture module
@@ -384,31 +384,31 @@
 #end
 
 #src There is no new version available at this time. Currently installed version is up to date.
-#dst 目前没有可用的新版本。当前安装的版本已是最新。
+#dst 当前已是最新版本。
 #end
 
 #src MSI Afterburner v%s is available for download. Do you want to open the download page now?
-#dst MSI Afterburner v%s 可供下载。是否要立即打开下载页面?
+#dst MSI Afterburner v%s 已可下载。是否立即打开下载页面？
 #end
 
 #src Cannot retrieve update information from the update server!
-#dst 无法从更新服务器检索更新信息!
+#dst 无法从更新服务器获取更新信息。
 #end
 
 #src Cannot establish connection with the update server!
-#dst 无法与更新服务器建立连接!
+#dst 无法连接到更新服务器。
 #end
 
 #src cannot open internet connection
-#dst 无法打开互联网连接
+#dst 无法建立网络连接
 #end
 
 #src cannot open server connection
-#dst 无法打开服务器连接
+#dst 无法连接到服务器
 #end
 
 #src cannot open HTTP request
-#dst 无法打开 HTTP 请求
+#dst 无法创建 HTTP 请求
 #end
 
 #src cannot send HTTP request
@@ -420,7 +420,7 @@
 #end
 
 #src proxy authentification required
-#dst 需要代理身份验证
+#dst 代理服务器需要身份验证
 #end
 
 #src cannot read file
@@ -432,15 +432,15 @@
 #end
 
 #src Reason : %s, error code %d
-#dst 原因:%s,错误代码 %d
+#dst 原因：%s，错误代码：%d
 #end
 
 #src Last checked on %A, %B %d, %Y, %H:%M:%S
-#dst 最后检查于 %Y-%m-%d %H:%M:%S
+#dst 上次检查于 %Y-%m-%d %H:%M:%S
 #end
 
 #src Warning! This version expires on %A, %B %d, %Y, %H:%M:%S!
-#dst 警告!此版本将于 %A,%B %d,%Y,%H:%M:%S 过期!
+#dst 警告！此版本将于 %Y-%m-%d %H:%M:%S 到期。
 #end
 
 #src Clock limits have been extended. Please reboot the PC in order to apply the changes.
@@ -472,7 +472,7 @@
 #end
 
 #src VFW compression : %s
-#dst VFW 压缩:%s
+#dst VFW 压缩：%s
 #end
 
 #src not configured
@@ -520,11 +520,11 @@
 #end
 
 #src Block OSD Server
-#dst 阻止 OSD 服务器
+#dst 屏蔽 OSD 服务器
 #end
 
 #src Capture screenshot
-#dst 捕获屏幕截图
+#dst 截取屏幕
 #end
 
 #src Capture video
@@ -568,7 +568,7 @@
 #end
 
 #src %SERVERPRODUCTNAME% installation has been detected. It will be able to provide additional functionality to %PRODUCTNAME% after restarting the application.  Do you want to restart it now?
-#dst 检测到 %SERVERPRODUCTNAME% 安装。重启应用程序后,它将能够为 %PRODUCTNAME% 提供附加功能。是否要立即重启?
+#dst 检测到已安装 %SERVERPRODUCTNAME%。重启后，%PRODUCTNAME% 即可使用它提供的附加功能。是否立即重启？
 #end
 
 #src Version
@@ -589,7 +589,7 @@
 #end
 
 #src external plugin : %s
-#dst 外部插件 : %s
+#dst 外部插件：%s
 #end
 
 #src Please configure external plugin or select different video format.
@@ -693,7 +693,7 @@
 #end
 
 #src Cannot find selected session in log file, probably the file has been changed! Do you want to refresh sessions list now?
-#dst 在日志文件中找不到所选会话,文件可能已被更改!是否立即刷新会话列表?
+#dst 日志中找不到所选会话，文件可能已更改。是否刷新会话列表？
 #end
 
 #src Subsession
@@ -721,11 +721,11 @@
 #end
 
 #src Begin FPS recording
-#dst 开始 FPS 记录
+#dst 开始记录帧率
 #end
 
 #src End FPS recording
-#dst 结束 FPS 记录
+#dst 停止记录帧率
 #end
 
 #src benchmark module
@@ -741,7 +741,7 @@
 #end
 
 #src Alarm threshold reached on <%s>, alarm time %dms!
-#dst <%s> 已达到报警阈值,报警时间 %dms!
+#dst <%s> 已达到报警阈值，报警时长为 %d 毫秒！
 #end
 
 #src AUX2 controller
@@ -757,7 +757,7 @@
 #end
 
 #src Please enter integer value in %d-%d range!
-#dst 请输入 %d-%d 范围内的整数!
+#dst 请输入 %d 到 %d 之间的整数。
 #end
 
 #src Colors library
@@ -769,7 +769,7 @@
 #end
 
 #src Sizes library
-#dst 尺寸库
+#dst 字号库
 #end
 
 #src Value alignment
@@ -801,19 +801,19 @@
 #end
 
 #src Index size
-#dst 索引尺寸
+#dst 索引字号
 #end
 
 #src Value size
-#dst 数值尺寸
+#dst 数值字号
 #end
 
 #src Units size
-#dst 单位尺寸
+#dst 单位字号
 #end
 
 #src Graph text size
-#dst 图表文本尺寸
+#dst 图表文字字号
 #end
 
 #src <undefined>
@@ -837,7 +837,7 @@
 #end
 
 #src Size %d
-#dst 尺寸 %d
+#dst 字号 %d
 #end
 
 #src %d%% subscript
@@ -877,7 +877,7 @@
 #end
 
 #src Group size
-#dst 组尺寸
+#dst 分组字号
 #end
 
 #src Edit color
@@ -885,11 +885,11 @@
 #end
 
 #src Edit alignment
-#dst 编辑对齐
+#dst 编辑对齐方式
 #end
 
 #src Edit size
-#dst 编辑尺寸
+#dst 编辑字号
 #end
 
 #src Width
@@ -953,7 +953,7 @@
 #end
 
 #src diagram
-#dst 图表
+#dst 填充图
 #end
 
 #src barchart
@@ -961,11 +961,11 @@
 #end
 
 #src There is no description available for this plugin
-#dst 此插件没有可用的描述
+#dst 此插件没有提供说明
 #end
 
 #src Warning! Applied hardware monitoring plugin settings cannot be canceled. It is recommended to apply hardware monitoring settings, otherwise it will be corrected after restarting application according to changed plugin settings. Do you want to apply hardware monitoring settings now?
-#dst 警告!已应用的硬件监控插件设置无法取消。建议应用硬件监控设置,否则将在重启应用程序后根据已更改的插件设置进行更正。是否立即应用硬件监控设置?
+#dst 已应用的监控插件设置无法撤销。建议同时应用硬件监控设置，否则程序将在下次启动时根据插件设置自动调整。是否立即应用？
 #end
 
 #src External profile loaded
@@ -985,7 +985,7 @@
 #end
 
 #src System size %d
-#dst 系统尺寸 %d
+#dst 系统字号 %d
 #end
 
 #src top
@@ -1005,7 +1005,7 @@
 #end
 
 #src Width (embedded)
-#dst 宽度(嵌入)
+#dst 宽度（嵌入）
 #end
 
 #src Top graphs
